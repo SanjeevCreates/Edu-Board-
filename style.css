@@ -1,0 +1,327 @@
+/* General Styling & Variables */
+:root {
+    --primary-blue: #007bff;
+    --dark-blue: #0056b3;
+    --light-grey: #f4f7f9;
+    --medium-grey: #dcdcdc;
+    --dark-grey: #555;
+    --card-bg: #ffffff;
+    --shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: var(--light-grey);
+    color: var(--dark-grey);
+}
+
+/* Dashboard Layout using CSS Grid */
+.dashboard-container {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    min-height: 100vh;
+}
+
+/* Sidebar Navigation */
+.sidebar {
+    background-color: var(--primary-blue);
+    color: #fff;
+    padding: 2rem 1.5rem;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    margin-bottom: 1rem;
+}
+
+.sidebar a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.sidebar a:hover, .sidebar li.active a {
+    background-color: var(--dark-blue);
+}
+
+.sidebar a i {
+    margin-right: 1rem;
+    font-size: 1.1rem;
+}
+
+/* Main Content Area */
+.main-content {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Top Navbar */
+.top-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--card-bg);
+    padding: 1rem 2rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.top-navbar .page-title {
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.top-navbar .user-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.user-info .notifications-icon {
+    font-size: 1.25rem;
+    color: var(--dark-grey);
+    cursor: pointer;
+}
+
+.user-info .user-name {
+    font-weight: bold;
+}
+
+.user-info .avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid var(--medium-grey);
+}
+
+/* Cards Section */
+.card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: var(--shadow);
+}
+
+.overview-cards-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.overview-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.overview-card .icon {
+    font-size: 2.5rem;
+    color: var(--primary-blue);
+    background-color: var(--light-grey);
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+.overview-card .card-info h3 {
+    font-size: 1rem;
+    color: #333;
+}
+
+.overview-card .card-info p {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--primary-blue);
+}
+
+/* Two-Column Content Row */
+.content-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+}
+
+h2 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+/* Progress Table */
+.progress-table-card {
+    padding: 0;
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 1rem 1.5rem;
+    text-align: left;
+    border-bottom: 1px solid var(--light-grey);
+}
+
+th {
+    background-color: var(--light-grey);
+    color: var(--dark-grey);
+    font-weight: 600;
+}
+
+.progress-bar-container {
+    background-color: var(--light-grey);
+    border-radius: 10px;
+    height: 10px;
+    width: 100%;
+}
+
+.progress-bar {
+    background-color: var(--primary-blue);
+    height: 100%;
+    border-radius: 10px;
+}
+
+/* Deadlines Section */
+.deadlines-list-card ul {
+    list-style: none;
+}
+
+.deadlines-list-card li {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--light-grey);
+}
+
+.deadlines-list-card li:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.deadlines-list-card .badge {
+    background-color: var(--primary-blue);
+    color: #fff;
+    padding: 0.5rem 0.75rem;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 0.8rem;
+    text-align: center;
+    min-width: 60px;
+}
+
+.deadlines-list-card .deadline-details h4 {
+    font-size: 1rem;
+    color: #333;
+    margin-bottom: 0.25rem;
+}
+
+.deadlines-list-card .deadline-details p {
+    font-size: 0.9rem;
+    color: var(--dark-grey);
+}
+
+/* Student Profile Card */
+.profile-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.5rem;
+}
+
+.profile-card .profile-avatar img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid var(--primary-blue);
+}
+
+.profile-details p {
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .dashboard-container {
+        grid-template-columns: 200px 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-container {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        display: none; /* Sidebar is hidden on smaller screens */
+    }
+    
+    .top-navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+        padding: 1.5rem;
+    }
+    
+    .user-info {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .main-content {
+        padding: 1.5rem;
+    }
+
+    .content-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-content {
+        padding: 1rem;
+    }
+
+    .overview-cards-section {
+        grid-template-columns: 1fr;
+    }
+
+    .overview-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .overview-card .icon {
+        padding: 0.75rem;
+        font-size: 2rem;
+    }
+}

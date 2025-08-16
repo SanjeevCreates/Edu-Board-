@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduBoard - Student Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <nav class="sidebar">
+            <div class="logo">EduBoard</div>
+            <ul>
+                <li class="active"><a href="#"><i class="fas fa-home"></i> Dashboard</a></li>
+                <li><a href="#"><i class="fas fa-book"></i> Subjects</a></li>
+                <li><a href="#"><i class="fas fa-calendar-check"></i> Attendance</a></li>
+                <li><a href="#"><i class="fas fa-user-circle"></i> Profile</a></li>
+                <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <header class="top-navbar">
+                <h1 class="page-title">Dashboard</h1>
+                <div class="user-info">
+                    <i class="fas fa-bell notifications-icon"></i>
+                    <span class="user-name">Alex Johnson</span>
+                    <img src="https://res.cloudinary.com/de6tslgzn/image/upload/v1755343474/1726646454459_kwmbwe.jpg" alt="Student's profile picture" class="avatar">
+                </div>
+            </header>
+
+            <section class="overview-cards-section">
+                <article class="card overview-card">
+                    <i class="fas fa-graduation-cap icon"></i>
+                    <div class="card-info">
+                        <h3>GPA</h3>
+                        <p>3.85</p>
+                    </div>
+                </article>
+                <article class="card overview-card">
+                    <i class="fas fa-user-friends icon"></i>
+                    <div class="card-info">
+                        <h3>Attendance</h3>
+                        <p>92%</p>
+                    </div>
+                </article>
+                <article class="card overview-card">
+                    <i class="fas fa-clipboard-list icon"></i>
+                    <div class="card-info">
+                        <h3>Assignments Due</h3>
+                        <p>3</p>
+                    </div>
+                </article>
+                <article class="card overview-card">
+                    <i class="fas fa-credit-card icon"></i>
+                    <div class="card-info">
+                        <h3>Total Credits</h3>
+                        <p>45</p>
+                    </div>
+                </article>
+            </section>
+            
+            <div class="content-row">
+                <section class="progress-section">
+                    <h2>Subject Progress</h2>
+                    <div class="card progress-table-card">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Subject</th>
+                                    <th>Progress</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>History</td>
+                                    <td>
+                                        <div class="progress-bar-container">
+                                            <div class="progress-bar" style="width: 75%;"></div>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Mathematics</td>
+                                    <td>
+                                        <div class="progress-bar-container">
+                                            <div class="progress-bar" style="width: 90%;"></div>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Physics</td>
+                                    <td>
+                                        <div class="progress-bar-container">
+                                            <div class="progress-bar" style="width: 50%;"></div>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Chemistry</td>
+                                    <td>
+                                        <div class="progress-bar-container">
+                                            <div class="progress-bar" style="width: 85%;"></div>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="deadlines-section">
+                    <h2>Upcoming Deadlines</h2>
+                    <div class="card deadlines-list-card">
+                        <ul>
+                            <li>
+                                <span class="badge">Oct 20</span>
+                                <div class="deadline-details">
+                                    <h4>History Essay</h4>
+                                    <p>Thematic analysis of the Roman Empire.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="badge">Oct 25</span>
+                                <div class="deadline-details">
+                                    <h4>Physics Lab Report</h4>
+                                    <p>Experiment on projectile motion.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="badge">Nov 01</span>
+                                <div class="deadline-details">
+                                    <h4>Mathematics Quiz</h4>
+                                    <p>Chapter 5: Calculus and Integration.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+            
+            <section class="profile-section">
+                <h2>Student Profile</h2>
+                <div class="card profile-card">
+                    <div class="profile-avatar">
+                        <img src="https://res.cloudinary.com/de6tslgzn/image/upload/v1755343474/1726646454459_kwmbwe.jpg" alt="Student profile picture">
+                    </div>
+                    <div class="profile-details">
+                        <p><strong>Name:</strong> Alex Johnson</p>
+                        <p><strong>Roll No:</strong> 2023-12345</p>
+                        <p><strong>Email:</strong> alex.j@example.edu</p>
+                        <p><strong>College:</strong> Tech University</p>
+                        <p><strong>Department:</strong> Computer Science</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+</body>
+</html>
